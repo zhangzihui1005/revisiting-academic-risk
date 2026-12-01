@@ -1,19 +1,19 @@
 {
-  "release": "5.1",
+  "release": "5.2",
   "files": {
     ".zenodo.json": {
-      "bytes": 1893,
-      "sha256": "5a1f88195a10c841d85c1b708bb7f43cd5eb4758ec9a26bacf5e87b8a63a4d0b",
+      "bytes": 2065,
+      "sha256": "1167f65238740493fc9b22c6dc24134bec5fb9edb42910e0ab630ca94f2e6cc2",
       "comparison": "utf8-lf",
-      "lf_bytes": 1893,
-      "lf_sha256": "5a1f88195a10c841d85c1b708bb7f43cd5eb4758ec9a26bacf5e87b8a63a4d0b"
+      "lf_bytes": 2065,
+      "lf_sha256": "1167f65238740493fc9b22c6dc24134bec5fb9edb42910e0ab630ca94f2e6cc2"
     },
     "CITATION.cff": {
-      "bytes": 681,
-      "sha256": "bb1cbca9645848fef26ebab793b57fbf38d21ab31c95315ba9d0542d65364671",
+      "bytes": 650,
+      "sha256": "c8e04c7aa981ff4688bfc456a8843c264320ea77f8d9a19f6413704276ba6d56",
       "comparison": "utf8-lf",
-      "lf_bytes": 681,
-      "lf_sha256": "bb1cbca9645848fef26ebab793b57fbf38d21ab31c95315ba9d0542d65364671"
+      "lf_bytes": 650,
+      "lf_sha256": "c8e04c7aa981ff4688bfc456a8843c264320ea77f8d9a19f6413704276ba6d56"
     },
     "code/e1_independent_audit.py": {
       "bytes": 4211,
@@ -388,11 +388,11 @@
       "lf_sha256": "8d6aca3f1540a1d66a7a843e610f5e9c36e8d60d291719ec57ac85d4113403a9"
     },
     "README.md": {
-      "bytes": 11343,
-      "sha256": "1b5423cf06461134721c5ac3b7dafb860007a3634be14f10ebda10c0a808efd4",
+      "bytes": 11756,
+      "sha256": "fbc466bac55f7c610cfca1369e24d6fd81ed5068f7955f1ccc8ed5e8408c38b8",
       "comparison": "utf8-lf",
-      "lf_bytes": 11343,
-      "lf_sha256": "1b5423cf06461134721c5ac3b7dafb860007a3634be14f10ebda10c0a808efd4"
+      "lf_bytes": 11756,
+      "lf_sha256": "fbc466bac55f7c610cfca1369e24d6fd81ed5068f7955f1ccc8ed5e8408c38b8"
     },
     "RELEASE_QA.json": {
       "bytes": 769,
@@ -628,15 +628,20 @@
       "lf_sha256": "d07e7bd095c3397c8ab9039cd9045434988df65729991da4a5a754d0e6238b27"
     },
     "UPLOAD_GUIDE_CN.txt": {
-      "bytes": 198,
-      "sha256": "8c177d7c2c978000b2a86d9d8b696906c3595388d84bb4b42f9b73170ab9d9b2",
+      "bytes": 196,
+      "sha256": "5187182553ee5873c85c467895ad8eef6a9aceb6322368713040ef4b8925947f",
       "comparison": "utf8-lf",
-      "lf_bytes": 198,
-      "lf_sha256": "8c177d7c2c978000b2a86d9d8b696906c3595388d84bb4b42f9b73170ab9d9b2"
+      "lf_bytes": 196,
+      "lf_sha256": "5187182553ee5873c85c467895ad8eef6a9aceb6322368713040ef4b8925947f"
     },
     "round2.zip": {
       "bytes": 2300694,
       "sha256": "4b41f9a07a745bfd869b9cb309c8a3251236a3897f4816a52f252071a05944c3",
+      "comparison": "binary"
+    },
+    "round3.zip": {
+      "bytes": 19805033,
+      "sha256": "78c327dd7081c8dc3a156e4f3e05bcff177242bb69ba0c2f457280be622693dd",
       "comparison": "binary"
     }
   }

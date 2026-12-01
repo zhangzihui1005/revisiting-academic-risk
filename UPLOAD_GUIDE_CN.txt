@@ -1,1 +1,1 @@
-v5.1 新增早退训练人群敏感性分析。先运行 reviewer.py restore 解包冻结输入，再解压 round2.zip 并按其 README 执行。v5.0 历史版本 DOI 为 10.5281/zenodo.24215762。
+v5.2 收录扩大第28天训练集后的 Fail 增益、配对区间、概率误差和图件。解压 round3.zip，按其 README 复算。v5.1 的训练程序和退课结果保存在 round2.zip。

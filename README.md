@@ -1,6 +1,8 @@
 # Temporal gains in academic-risk prediction
 
-The version-specific DOI is [10.5281/zenodo.24548788](https://doi.org/10.5281/zenodo.24548788). Version 5.1 retains the [v5.0 historical archive](https://doi.org/10.5281/zenodo.24215762) and adds the early-withdrawal training sensitivity. Download and extract `round2.zip` to `round2/`. Its README lists commands for the two CatBoost refits, an independent bootstrap replay and Figure 2. The primary estimates are in `round2/results/tables/S45A_common_target_gains.csv` and `S45B_dynamic_day28.csv`.
+Version 5.2 adds the paired Fail analysis of expanded Day 28 training on three previously examined targets. It provides the individual scores, student-cluster draws, an independent numerical replay, both probability losses for Table 3, and data and artwork for Figures 2, 4 and 5. The three-class scores come from the same fits used in v5.1. Extract `round3.zip` into `round3/` and follow its README for a self-contained replay. Table S45C is in `round3/results/tables/S45C_common_target_fail_gains.csv`.
+
+The [v5.1 archive](https://doi.org/10.5281/zenodo.24548788) contains the two expanded-training CatBoost fits and the withdrawal and screening analyses (Tables S45A/B). Extract `round2.zip` for the associated commands. The [v5.0 archive](https://doi.org/10.5281/zenodo.24215762) contains the preceding development, calibration and full-risk-set controls. All earlier computational entry points are retained.
 
 ## Start here
 
