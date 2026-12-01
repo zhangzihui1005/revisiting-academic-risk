@@ -1,5 +1,7 @@
 # Temporal gains in academic-risk prediction
 
+Version DOI: [10.5281/zenodo.24712721](https://doi.org/10.5281/zenodo.24712721).
+
 Version 5.2 adds the paired Fail analysis of expanded Day 28 training on three previously examined targets. It provides the individual scores, student-cluster draws, an independent numerical replay, both probability losses for Table 3, and data and artwork for Figures 2, 4 and 5. The three-class scores come from the same fits used in v5.1. Extract `round3.zip` into `round3/` and follow its README for a self-contained replay. Table S45C is in `round3/results/tables/S45C_common_target_fail_gains.csv`.
 
 The [v5.1 archive](https://doi.org/10.5281/zenodo.24548788) contains the two expanded-training CatBoost fits and the withdrawal and screening analyses (Tables S45A/B). Extract `round2.zip` for the associated commands. The [v5.0 archive](https://doi.org/10.5281/zenodo.24215762) contains the preceding development, calibration and full-risk-set controls. All earlier computational entry points are retained.
